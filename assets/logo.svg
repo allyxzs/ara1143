@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1143">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#040a16"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<rect x="34" y="62" width="172" height="74" rx="16" fill="#000000" stroke="#38bdf8" stroke-width="4"/>
+<rect x="52" y="82" width="56" height="34" rx="8" fill="none" stroke="#ffffff" stroke-width="5"/>
+<text x="80" y="108" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#ffffff">CC</text>
+<rect x="122" y="86" width="66" height="10" rx="5" fill="#e0f2fe"/>
+<rect x="122" y="106" width="44" height="10" rx="5" fill="#38bdf8"/>
+<path d="M70 160 q14 -26 28 0 q14 26 28 0 q14 -26 28 0 q8 15 16 6" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+<text x="120" y="208" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#f0f9ff">ARA 1143</text>
+</svg>
